@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 50px;
+    margin-top: 30px;
+}
+
+h2 {
+    font-weight: normal;
+    margin-top: -10px;
+}
+
+img {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 6px solid white;
+    margin-top: 25px;
+    object-fit: cover;
+}
+
+.message {
+    max-width: 700px;
+    margin: 30px auto;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    color: #ff4f81;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffe6ec;
+}
+
+.hidden {
+    display: none;
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+/* floating hearts */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-800px); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy Birthday 💖</h1>
+<h2>To Someone Truly Special ✨</h2>
+
+<img src="herphoto.jpg" alt="Her Picture">
+
+<div class="message">
+<p>
+Today is not just any day… it’s the day someone really amazing was born 😊
+</p>
+
+<p>
+You are kind, caring, beautiful, and honestly one of the sweetest people anyone could ever meet.
+</p>
+
+<p>
+The way you talk, the way you smile, the way you make people feel comfortable… it’s something rare.
+</p>
+
+<p>
+You deserve happiness, peace, love, and everything good this world has to offer 💕
+</p>
+
+<p>
+I hope this new year of your life brings you closer to your dreams and fills your days with joy.
+</p>
+
+<p>
+Just know that you are appreciated more than you think… and today is all about YOU 🎉
+</p>
+</div>
+
+<button onclick="showMessage()">Click me 🎁</button>
+
+<div id="extra" class="hidden">
+    💫 You’re not just special today… you’re special every single day 💖
+</div>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("extra").style.display = "block";
+}
+
+// floating hearts generator
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}, 300);
+</script>
+
+</body>
+</html>
